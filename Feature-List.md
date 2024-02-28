@@ -2,7 +2,7 @@
 
 ViNiInvest, a Robinhood clone, is a website for users to run their money, investing in stocks, options, and ETFs.
 
-## 0. New account creation, login, log out, and guest/demo log-in
+## 0. Users
 
 * Users can sign up, log in, and log out.
 * Users can use a demo log-in to try the site.
