@@ -1,4 +1,5 @@
 
-<img width="663" alt="image" src="https://github.com/NickyViNi/ViNiInvest/assets/143028175/5874d8ca-d545-44ce-8a2b-6ac61773bf9c">
+<img width="699" alt="image" src="https://github.com/NickyViNi/ViNiInvest/assets/143028175/0ebe84b3-41b7-4aeb-92a2-8427ca86632a">
+
 
 
