@@ -26,6 +26,7 @@ ViNiInvest, a Robinhood clone, is a website for users to run their money, invest
 
 ## 3. Watchlist
 
+* Users should be able to create a new watchlist.
 * Users should be able to view all of their watched stocks.
 * Users should be able to add a stock to their watchlist.
 * Users should be able to remove a stock from their watchlist.
@@ -39,4 +40,4 @@ ViNiInvest, a Robinhood clone, is a website for users to run their money, invest
 
 * Users should be able to view their transaction history.
 * Users should be able to "order" stocks at a certain time/frequency.
-* Users should be able to cancel transactions.
+* Users should be able to update or cancel transactions.
